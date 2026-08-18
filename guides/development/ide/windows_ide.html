@@ -521,12 +521,12 @@ We will use this one from the blender documentation:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">bpy</span>
 
 <span class="k">class</span><span class="w"> </span><span class="nc">HelloWorldPanel</span><span class="p">(</span><span class="n">bpy</span><span class="o">.</span><span class="n">types</span><span class="o">.</span><span class="n">Panel</span><span class="p">):</span>
-<span class="w">   </span><span class="sd">&quot;&quot;&quot;Creates a Panel in the Object properties window&quot;&quot;&quot;</span>
-   <span class="n">bl_label</span> <span class="o">=</span> <span class="s2">&quot;Hello World Panel&quot;</span>
-   <span class="n">bl_idname</span> <span class="o">=</span> <span class="s2">&quot;OBJECT_PT_hello&quot;</span>
-   <span class="n">bl_space_type</span> <span class="o">=</span> <span class="s1">&#39;PROPERTIES&#39;</span>
-   <span class="n">bl_region_type</span> <span class="o">=</span> <span class="s1">&#39;WINDOW&#39;</span>
-   <span class="n">bl_context</span> <span class="o">=</span> <span class="s2">&quot;object&quot;</span>
+<span class="w">   </span><span class="sd">"""Creates a Panel in the Object properties window"""</span>
+   <span class="n">bl_label</span> <span class="o">=</span> <span class="s2">"Hello World Panel"</span>
+   <span class="n">bl_idname</span> <span class="o">=</span> <span class="s2">"OBJECT_PT_hello"</span>
+   <span class="n">bl_space_type</span> <span class="o">=</span> <span class="s1">'PROPERTIES'</span>
+   <span class="n">bl_region_type</span> <span class="o">=</span> <span class="s1">'WINDOW'</span>
+   <span class="n">bl_context</span> <span class="o">=</span> <span class="s2">"object"</span>
 
    <span class="k">def</span><span class="w"> </span><span class="nf">draw</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">context</span><span class="p">):</span>
       <span class="n">layout</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">layout</span>
@@ -534,15 +534,15 @@ We will use this one from the blender documentation:</p>
       <span class="n">obj</span> <span class="o">=</span> <span class="n">context</span><span class="o">.</span><span class="n">object</span>
 
       <span class="n">row</span> <span class="o">=</span> <span class="n">layout</span><span class="o">.</span><span class="n">row</span><span class="p">()</span>
-      <span class="n">row</span><span class="o">.</span><span class="n">label</span><span class="p">(</span><span class="n">text</span><span class="o">=</span><span class="s2">&quot;Hello world!&quot;</span><span class="p">,</span> <span class="n">icon</span><span class="o">=</span><span class="s1">&#39;WORLD_DATA&#39;</span><span class="p">)</span>
+      <span class="n">row</span><span class="o">.</span><span class="n">label</span><span class="p">(</span><span class="n">text</span><span class="o">=</span><span class="s2">"Hello world!"</span><span class="p">,</span> <span class="n">icon</span><span class="o">=</span><span class="s1">'WORLD_DATA'</span><span class="p">)</span>
 
       <span class="n">row</span> <span class="o">=</span> <span class="n">layout</span><span class="o">.</span><span class="n">row</span><span class="p">()</span>
-      <span class="n">row</span><span class="o">.</span><span class="n">label</span><span class="p">(</span><span class="n">text</span><span class="o">=</span><span class="s2">&quot;Active object is: &quot;</span> <span class="o">+</span> <span class="n">obj</span><span class="o">.</span><span class="n">name</span><span class="p">)</span>
+      <span class="n">row</span><span class="o">.</span><span class="n">label</span><span class="p">(</span><span class="n">text</span><span class="o">=</span><span class="s2">"Active object is: "</span> <span class="o">+</span> <span class="n">obj</span><span class="o">.</span><span class="n">name</span><span class="p">)</span>
       <span class="n">row</span> <span class="o">=</span> <span class="n">layout</span><span class="o">.</span><span class="n">row</span><span class="p">()</span>
-      <span class="n">row</span><span class="o">.</span><span class="n">prop</span><span class="p">(</span><span class="n">obj</span><span class="p">,</span> <span class="s2">&quot;name&quot;</span><span class="p">)</span>
+      <span class="n">row</span><span class="o">.</span><span class="n">prop</span><span class="p">(</span><span class="n">obj</span><span class="p">,</span> <span class="s2">"name"</span><span class="p">)</span>
 
       <span class="n">row</span> <span class="o">=</span> <span class="n">layout</span><span class="o">.</span><span class="n">row</span><span class="p">()</span>
-      <span class="n">row</span><span class="o">.</span><span class="n">operator</span><span class="p">(</span><span class="s2">&quot;mesh.primitive_cube_add&quot;</span><span class="p">)</span>
+      <span class="n">row</span><span class="o">.</span><span class="n">operator</span><span class="p">(</span><span class="s2">"mesh.primitive_cube_add"</span><span class="p">)</span>
 
 
 <span class="k">def</span><span class="w"> </span><span class="nf">register</span><span class="p">():</span>
@@ -553,11 +553,11 @@ We will use this one from the blender documentation:</p>
    <span class="n">bpy</span><span class="o">.</span><span class="n">utils</span><span class="o">.</span><span class="n">unregister_class</span><span class="p">(</span><span class="n">HelloWorldPanel</span><span class="p">)</span>
 
 
-<span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">&quot;__main__&quot;</span><span class="p">:</span>
-   <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Hello World: run from Blender Text Editor&quot;</span><span class="p">)</span>
+<span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">"__main__"</span><span class="p">:</span>
+   <span class="nb">print</span><span class="p">(</span><span class="s2">"Hello World: run from Blender Text Editor"</span><span class="p">)</span>
 <span class="k">else</span><span class="p">:</span>
-   <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Hello World: run from VSCode&quot;</span><span class="p">)</span>
-   <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;NOTE. __name__ is : </span><span class="si">{</span><span class="vm">__name__</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+   <span class="nb">print</span><span class="p">(</span><span class="s2">"Hello World: run from VSCode"</span><span class="p">)</span>
+   <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"NOTE. __name__ is : </span><span class="si">{</span><span class="vm">__name__</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
 <span class="n">register</span><span class="p">()</span>
 </pre></div>
@@ -853,8 +853,8 @@ Press CTRL-SHIFT-P and type “Blender: Start”. Blender will start.
 Open the cloned folder and go to  <em>src &gt; bonsai &gt; bonsai &gt; bim &gt; module &gt; light &gt; prop.py</em> and go to line 75.
 Add a line for a print statement and click on the left side of the line number to add a break-point.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="mi">74</span>   <span class="k">def</span><span class="w"> </span><span class="nf">update_shadow_mode</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">context</span><span class="p">):</span>
-<span class="mi">75</span>      <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Shadow mode&quot;</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">shadow_mode</span><span class="p">)</span>
-<span class="mi">76</span>      <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">shadow_mode</span> <span class="o">==</span> <span class="s2">&quot;SHADING&quot;</span><span class="p">:</span>
+<span class="mi">75</span>      <span class="nb">print</span><span class="p">(</span><span class="s2">"Shadow mode"</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">shadow_mode</span><span class="p">)</span>
+<span class="mi">76</span>      <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">shadow_mode</span> <span class="o">==</span> <span class="s2">"SHADING"</span><span class="p">:</span>
 </pre></div>
 </div>
 <p>Set a break-point in line 75.</p>

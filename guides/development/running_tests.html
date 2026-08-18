@@ -470,7 +470,7 @@ BDD background in Ruby’s RSpec, PHP’s PHPSpec, and PHP’s Prophecy, this is
 similar.</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nb">cd</span><span class="w"> </span>src/bonsai/
 make<span class="w"> </span>test-core
-<span class="c1"># If you&#39;re on Windows, and don&#39;t want to use make, use:</span>
+<span class="c1"># If you're on Windows, and don't want to use make, use:</span>
 pytest<span class="w"> </span>-p<span class="w"> </span>no:pytest-blender<span class="w"> </span>test/core
 </pre></div>
 </div>
@@ -485,7 +485,7 @@ following dependencies:</p>
 (e.g.  through the <code class="docutils literal notranslate"><span class="pre">blender</span></code> command in your path)</p></li>
 </ul>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>pip<span class="w"> </span>install<span class="w"> </span>pytest-blender
-<span class="c1"># Check that &quot;Blender&quot; is in your system&#39;s path</span>
+<span class="c1"># Check that "Blender" is in your system's path</span>
 blender
 </pre></div>
 </div>
@@ -529,7 +529,7 @@ of all concrete functions.</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nb">cd</span><span class="w"> </span>src/bonsai/
 make<span class="w"> </span>test-tool<span class="w"> </span><span class="c1"># Test everything</span>
 make<span class="w"> </span>test-tool<span class="w"> </span><span class="nv">MODULE</span><span class="o">=</span>foo<span class="w"> </span><span class="c1"># Only test a single module</span>
-<span class="c1"># If you&#39;re on Windows, and don&#39;t want to use make, use:</span>
+<span class="c1"># If you're on Windows, and don't want to use make, use:</span>
 pytest<span class="w"> </span>test/tool<span class="w"> </span><span class="c1"># Test everything</span>
 pytest<span class="w"> </span>test/tool/test_foo.py<span class="w"> </span><span class="c1"># Only test a single module</span>
 </pre></div>
@@ -546,9 +546,9 @@ test georeferencing features: <code class="docutils literal notranslate"><span c
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nb">cd</span><span class="w"> </span>src/bonsai/
 make<span class="w"> </span>test-bim<span class="w"> </span><span class="c1"># Test everything</span>
 make<span class="w"> </span>test-bim<span class="w"> </span><span class="nv">MODULE</span><span class="o">=</span>foo<span class="w"> </span><span class="c1"># Only test a single module</span>
-<span class="c1"># If you&#39;re on Windows, and don&#39;t want to use make, use:</span>
+<span class="c1"># If you're on Windows, and don't want to use make, use:</span>
 pytest<span class="w"> </span>test/bim<span class="w"> </span><span class="c1"># Test everything</span>
-pytest<span class="w"> </span>test/bim<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;foo&quot;</span><span class="w"> </span>./<span class="w"> </span>--maxfail<span class="o">=</span><span class="m">1</span><span class="w"> </span><span class="c1"># Only test a single module</span>
+pytest<span class="w"> </span>test/bim<span class="w"> </span>-m<span class="w"> </span><span class="s2">"foo"</span><span class="w"> </span>./<span class="w"> </span>--maxfail<span class="o">=</span><span class="m">1</span><span class="w"> </span><span class="c1"># Only test a single module</span>
 </pre></div>
 </div>
 </section>

@@ -449,13 +449,13 @@ dataset.</p>
 <p>Let’s see how undo works in a basic Blender add-on without IFC or Bonsai
 getting involved.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Foobar</span><span class="p">(</span><span class="n">bpy</span><span class="o">.</span><span class="n">types</span><span class="o">.</span><span class="n">Operator</span><span class="p">):</span>
-    <span class="n">bl_idname</span> <span class="o">=</span> <span class="s2">&quot;foobar&quot;</span>
-    <span class="n">bl_label</span> <span class="o">=</span> <span class="s2">&quot;Foobar&quot;</span>
-<span class="hll">    <span class="n">bl_options</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;REGISTER&quot;</span><span class="p">,</span> <span class="s2">&quot;UNDO&quot;</span><span class="p">}</span>
+    <span class="n">bl_idname</span> <span class="o">=</span> <span class="s2">"foobar"</span>
+    <span class="n">bl_label</span> <span class="o">=</span> <span class="s2">"Foobar"</span>
+<span class="hll">    <span class="n">bl_options</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"REGISTER"</span><span class="p">,</span> <span class="s2">"UNDO"</span><span class="p">}</span>
 </span>
     <span class="k">def</span><span class="w"> </span><span class="nf">execute</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">context</span><span class="p">):</span>
-        <span class="n">context</span><span class="o">.</span><span class="n">scene</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="s2">&quot;Foobar&quot;</span>
-        <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;FINISHED&quot;</span><span class="p">}</span>
+        <span class="n">context</span><span class="o">.</span><span class="n">scene</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="s2">"Foobar"</span>
+        <span class="k">return</span> <span class="p">{</span><span class="s2">"FINISHED"</span><span class="p">}</span>
 </pre></div>
 </div>
 <p>This operation changes Blender data. The important line is <code class="docutils literal notranslate"><span class="pre">bl_options</span> <span class="pre">=</span>
@@ -466,9 +466,9 @@ out all the changes automatically and you don’t need to do anything.</p>
 Blender data, this solution is sufficient.</p>
 <p>Now let’s look at pure IfcOpenShell.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">ifcopenshell</span>
-<span class="n">model</span> <span class="o">=</span> <span class="n">ifcopenshell</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="s2">&quot;foo.ifc&quot;</span><span class="p">)</span>
+<span class="n">model</span> <span class="o">=</span> <span class="n">ifcopenshell</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="s2">"foo.ifc"</span><span class="p">)</span>
 <span class="hll"><span class="n">model</span><span class="o">.</span><span class="n">begin_transaction</span><span class="p">()</span>
-</span><span class="n">model</span><span class="o">.</span><span class="n">create_entity</span><span class="p">(</span><span class="s2">&quot;IfcWall&quot;</span><span class="p">)</span>
+</span><span class="n">model</span><span class="o">.</span><span class="n">create_entity</span><span class="p">(</span><span class="s2">"IfcWall"</span><span class="p">)</span>
 <span class="hll"><span class="n">model</span><span class="o">.</span><span class="n">end_transaction</span><span class="p">()</span>
 </span><span class="n">model</span><span class="o">.</span><span class="n">undo</span><span class="p">()</span>
 <span class="n">model</span><span class="o">.</span><span class="n">redo</span><span class="p">()</span>
@@ -480,16 +480,16 @@ want. Since IfcOpenShell has no interface, you manually run code like
 <p>This scenario where there is pure IfcOpenShell never occurs with Bonsai.
 Instead, stuff happens in Blender operators.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Foobar</span><span class="p">(</span><span class="n">bpy</span><span class="o">.</span><span class="n">types</span><span class="o">.</span><span class="n">Operator</span><span class="p">):</span>
-    <span class="n">bl_idname</span> <span class="o">=</span> <span class="s2">&quot;foobar&quot;</span>
-    <span class="n">bl_label</span> <span class="o">=</span> <span class="s2">&quot;Foobar&quot;</span>
-    <span class="n">bl_options</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;REGISTER&quot;</span><span class="p">,</span> <span class="s2">&quot;UNDO&quot;</span><span class="p">}</span>
+    <span class="n">bl_idname</span> <span class="o">=</span> <span class="s2">"foobar"</span>
+    <span class="n">bl_label</span> <span class="o">=</span> <span class="s2">"Foobar"</span>
+    <span class="n">bl_options</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"REGISTER"</span><span class="p">,</span> <span class="s2">"UNDO"</span><span class="p">}</span>
 
 <span class="hll">    <span class="k">def</span><span class="w"> </span><span class="nf">execute</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">context</span><span class="p">):</span>
 </span><span class="hll">        <span class="k">return</span> <span class="n">IfcStore</span><span class="o">.</span><span class="n">execute_ifc_operator</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">context</span><span class="p">)</span>
 </span>
     <span class="k">def</span><span class="w"> </span><span class="nf">_execute</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">context</span><span class="p">):</span>
         <span class="n">ifcopenshell</span><span class="o">.</span><span class="n">api</span><span class="o">.</span><span class="n">foo</span><span class="o">.</span><span class="n">bar</span><span class="p">(</span> <span class="n">tool</span><span class="o">.</span><span class="n">Ifc</span><span class="o">.</span><span class="n">get</span><span class="p">())</span>
-        <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;FINISHED&quot;</span><span class="p">}</span>
+        <span class="k">return</span> <span class="p">{</span><span class="s2">"FINISHED"</span><span class="p">}</span>
 </pre></div>
 </div>
 <p>When your operator manipulates (creates, removes, or edits) IFC data directly or
@@ -511,29 +511,29 @@ not tracked in the IFC data, and is not tracked in the element map, then you
 will have to write your own rollback (undo) and commit (redo) code for your
 operator. Here is an example.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Foobar</span><span class="p">(</span><span class="n">bpy</span><span class="o">.</span><span class="n">types</span><span class="o">.</span><span class="n">Operator</span><span class="p">):</span>
-    <span class="n">bl_idname</span> <span class="o">=</span> <span class="s2">&quot;foobar&quot;</span>
-    <span class="n">bl_label</span> <span class="o">=</span> <span class="s2">&quot;Foobar&quot;</span>
-    <span class="n">bl_options</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;REGISTER&quot;</span><span class="p">,</span> <span class="s2">&quot;UNDO&quot;</span><span class="p">}</span>
+    <span class="n">bl_idname</span> <span class="o">=</span> <span class="s2">"foobar"</span>
+    <span class="n">bl_label</span> <span class="o">=</span> <span class="s2">"Foobar"</span>
+    <span class="n">bl_options</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"REGISTER"</span><span class="p">,</span> <span class="s2">"UNDO"</span><span class="p">}</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">execute</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">context</span><span class="p">):</span>
         <span class="n">IfcStore</span><span class="o">.</span><span class="n">begin_transaction</span><span class="p">(</span><span class="n">operator</span><span class="p">)</span>
         <span class="n">old_value</span> <span class="o">=</span> <span class="n">Foo</span><span class="o">.</span><span class="n">bar</span>
         <span class="n">result</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_execute</span><span class="p">(</span><span class="n">context</span><span class="p">)</span>
         <span class="n">new_value</span> <span class="o">=</span> <span class="n">Foo</span><span class="o">.</span><span class="n">bar</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">transaction_data</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;old_value&quot;</span><span class="p">:</span> <span class="n">old_value</span><span class="p">,</span> <span class="s2">&quot;new_value&quot;</span><span class="p">:</span> <span class="n">new_value</span><span class="p">}</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">transaction_data</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"old_value"</span><span class="p">:</span> <span class="n">old_value</span><span class="p">,</span> <span class="s2">"new_value"</span><span class="p">:</span> <span class="n">new_value</span><span class="p">}</span>
         <span class="n">IfcStore</span><span class="o">.</span><span class="n">add_transaction_operation</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span>
         <span class="n">IfcStore</span><span class="o">.</span><span class="n">end_transaction</span><span class="p">(</span><span class="n">operator</span><span class="p">)</span>
         <span class="k">return</span> <span class="n">result</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">_execute</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">context</span><span class="p">):</span>
-        <span class="n">Foo</span><span class="o">.</span><span class="n">bar</span> <span class="o">=</span> <span class="s2">&quot;baz&quot;</span>
-        <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;FINISHED&quot;</span><span class="p">}</span>
+        <span class="n">Foo</span><span class="o">.</span><span class="n">bar</span> <span class="o">=</span> <span class="s2">"baz"</span>
+        <span class="k">return</span> <span class="p">{</span><span class="s2">"FINISHED"</span><span class="p">}</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">rollback</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">data</span><span class="p">):</span>
-        <span class="n">Foo</span><span class="o">.</span><span class="n">baz</span> <span class="o">=</span> <span class="n">data</span><span class="p">[</span><span class="s2">&quot;old_value&quot;</span><span class="p">]</span>
+        <span class="n">Foo</span><span class="o">.</span><span class="n">baz</span> <span class="o">=</span> <span class="n">data</span><span class="p">[</span><span class="s2">"old_value"</span><span class="p">]</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">commit</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">data</span><span class="p">):</span>
-        <span class="n">Foo</span><span class="o">.</span><span class="n">baz</span> <span class="o">=</span> <span class="n">data</span><span class="p">[</span><span class="s2">&quot;new_value&quot;</span><span class="p">]</span>
+        <span class="n">Foo</span><span class="o">.</span><span class="n">baz</span> <span class="o">=</span> <span class="n">data</span><span class="p">[</span><span class="s2">"new_value"</span><span class="p">]</span>
 </pre></div>
 </div>
 <p>Note that there is still a distinction between <code class="docutils literal notranslate"><span class="pre">execute</span></code> and <code class="docutils literal notranslate"><span class="pre">_execute</span></code>.
