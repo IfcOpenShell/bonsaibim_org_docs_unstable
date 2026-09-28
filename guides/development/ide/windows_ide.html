@@ -7,7 +7,7 @@
         <link rel="prefetch" href="https://bonsaibim.org/assets/images/blender/blender-logo.png" as="image">
 
     <link rel="shortcut icon" href="https://bonsaibim.org/assets/images/blender/blender-logo.png"><!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
-        <title>Windows - Bonsai 0.9.0alpha0 documentation</title>
+        <title>Windows - Bonsai 0.8.6 documentation</title>
       <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=3e69a11e" />
     <link rel="stylesheet" type="text/css" href="../../../_static/styles/furo.css?v=7bdb33bb" />
     <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
@@ -204,7 +204,7 @@
       </label>
     </div>
     <div class="header-center">
-      <a href="../../../index.html"><div class="brand">Bonsai 0.9.0alpha0 documentation</div></a>
+      <a href="../../../index.html"><div class="brand">Bonsai 0.8.6 documentation</div></a>
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
@@ -229,7 +229,7 @@
     <img class="sidebar-logo" src="https://bonsaibim.org/assets/images/blender/blender-logo.png" alt="Logo"/>
   </div>
   
-  <span class="sidebar-brand-text">Bonsai 0.9.0alpha0 documentation</span>
+  <span class="sidebar-brand-text">Bonsai 0.8.6 documentation</span>
   
   <select class="doc-version-switcher" onchange="switchDocs()">
     <option value="stable">Stable</option>
@@ -417,12 +417,12 @@
         </a>
         <div class="content-icon-container">
           <div class="view-this-page">
-  <a class="muted-link" href="https://github.com/IfcOpenShell/IfcOpenShell/blob/v0.9.0/src/bonsai/docs/guides/development/ide/windows_ide.rst?plain=true" title="View this page">
+  <a class="muted-link" href="https://github.com/IfcOpenShell/IfcOpenShell/blob/v0.8.0/src/bonsai/docs/guides/development/ide/windows_ide.rst?plain=true" title="View this page">
     <svg><use href="#svg-eye"></use></svg>
     <span class="visually-hidden">View this page</span>
   </a>
 </div><div class="edit-this-page">
-  <a class="muted-link" href="https://github.com/IfcOpenShell/IfcOpenShell/edit/v0.9.0/src/bonsai/docs/guides/development/ide/windows_ide.rst" rel="edit" title="Edit this page">
+  <a class="muted-link" href="https://github.com/IfcOpenShell/IfcOpenShell/edit/v0.8.0/src/bonsai/docs/guides/development/ide/windows_ide.rst" rel="edit" title="Edit this page">
     <svg><use href="#svg-pencil"></use></svg>
     <span class="visually-hidden">Edit this page</span>
   </a>
@@ -717,11 +717,36 @@ In this case we will clone the IfcOpenShell repository.</p>
 <a class="reference internal image-reference" href="../../../_images/cloned-repo.png"><img alt="../../../_images/cloned-repo.png" src="../../../_images/cloned-repo.png" style="width: 1000px;" />
 </a>
 </li>
-<li><p><strong>Link the Bonsai addon to the local cloned repository</strong>: We will now run a script that
-establishes links from the unstable-installation to the cloned repository so we
+<li><p><strong>Link the Bonsai addon to the local cloned repository</strong>: We will now edit the following
+script that establishes links from the unstable-installation to the cloned repository so we
 can easily see the changes done in the cloned repository taken effect when we load blender
-locally. Follow the <a class="reference internal" href="../installation.html#live-development-environment"><span class="std std-ref">Live development environment</span></a> section to run <code class="docutils literal notranslate"><span class="pre">dev_environment.py</span></code>. You need to run it as an
-administrator, with Blender closed.</p></li>
+locally.</p>
+<div class="blockbutton docutils container">
+<p><a class="reference download internal" download="" href="../../../_downloads/32fb8d39d295bf73e9493126f4b12e9d/dev_environment.bat"><code class="xref download docutils literal notranslate"><span class="pre">Download</span> <span class="pre">dev_environment.bat</span></code></a></p>
+</div>
+<p>Edit the file to match the paths in your system. In our case we will edit the following lines:</p>
+<ul class="simple">
+<li><p>SET REPO_PATH=%HOMEDRIVE%\Users\%USERNAME%\Documents\bonsaiDevel\IfcOpenShell</p></li>
+<li><p>SET BLENDER_PATH=%HOMEDRIVE%\Users\%USERNAME%\AppData\Roaming\Blender Foundation\Blender\4.2</p></li>
+<li><p>SET PACKAGE_PATH=%BLENDER_PATH%\extensions\.local\lib\python3.11\site-packages</p></li>
+<li><p>SET BONSAI_PATH=%BLENDER_PATH%\extensions\raw_githubusercontent_com\bonsai</p></li>
+</ul>
+<p>You need to run it as an administrator.</p>
+<a class="reference internal image-reference" href="../../../_images/run-as-administrator.png"><img alt="../../../_images/run-as-administrator.png" src="../../../_images/run-as-administrator.png" style="width: 1000px;" />
+</a>
+<p>Confirm the data and the script will create the necessary links.</p>
+<a class="reference internal image-reference" href="../../../_images/running-dev_environment-bat.png"><img alt="../../../_images/running-dev_environment-bat.png" src="../../../_images/running-dev_environment-bat.png" style="width: 1000px;" />
+</a>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>If you receive errors like this:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>The<span class="w"> </span>system<span class="w"> </span>cannot<span class="w"> </span>find<span class="w"> </span>the<span class="w"> </span>path<span class="w"> </span>specified.
+</pre></div>
+</div>
+<p>It means that you have not installed the Bonsai Blender extension. Please refer to tha
+last part of point 2. above and follow the <a class="reference external" href="https://docs.bonsaibim.org/guides/development/installation.html#unstable-installation">Unstable installation</a>.</p>
+</div>
+</li>
 <li><p><strong>Adjust the VSCode Blender extension</strong>: We will now make some adjustments to the VSCode Blender extension to ease the reload of the addon.
 Select the Extensions tool. Then  <span class="menuselection">Blender Development</span> and then select <span class="menuselection">Settings</span>.</p>
 <a class="reference internal image-reference" href="../../../_images/VSCode-blender-extension-settings.png"><img alt="../../../_images/VSCode-blender-extension-settings.png" src="../../../_images/VSCode-blender-extension-settings.png" style="width: 1000px;" />
@@ -994,7 +1019,7 @@ A simple way to do this is by using the GitHub Pull Request extension in VSCode.
               <a class="muted-link " href="https://ifcopenshell.org" aria-label="IfcOpenShell">
                 <img src="https://ifcopenshell.org/assets/images/logo.png" style="width: auto;" />
             </a>
-              <a class="muted-link " href="https://github.com/IfcOpenShell/IfcOpenShell/tree/v0.9.0/src/bonsai/docs" aria-label="GitHub">
+              <a class="muted-link " href="https://github.com/IfcOpenShell/IfcOpenShell/tree/v0.8.0/src/bonsai/docs" aria-label="GitHub">
                 <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16">
                     <path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"></path>
                 </svg>
@@ -1012,7 +1037,7 @@ A simple way to do this is by using the GitHub Pull Request extension in VSCode.
       
     </aside>
   </div>
-</div><script src="../../../_static/documentation_options.js?v=c72a7fdd"></script>
+</div><script src="../../../_static/documentation_options.js?v=279f42e0"></script>
     <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../../_static/scripts/furo.js?v=46bd48cc"></script>

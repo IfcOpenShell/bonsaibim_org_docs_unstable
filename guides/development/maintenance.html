@@ -7,7 +7,7 @@
         <link rel="prefetch" href="https://bonsaibim.org/assets/images/blender/blender-logo.png" as="image">
 
     <link rel="shortcut icon" href="https://bonsaibim.org/assets/images/blender/blender-logo.png"><!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
-        <title>Maintenance - Bonsai 0.9.0alpha0 documentation</title>
+        <title>Maintenance - Bonsai 0.8.6 documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=3e69a11e" />
     <link rel="stylesheet" type="text/css" href="../../_static/styles/furo.css?v=7bdb33bb" />
     <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
@@ -204,7 +204,7 @@
       </label>
     </div>
     <div class="header-center">
-      <a href="../../index.html"><div class="brand">Bonsai 0.9.0alpha0 documentation</div></a>
+      <a href="../../index.html"><div class="brand">Bonsai 0.8.6 documentation</div></a>
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
@@ -229,7 +229,7 @@
     <img class="sidebar-logo" src="https://bonsaibim.org/assets/images/blender/blender-logo.png" alt="Logo"/>
   </div>
   
-  <span class="sidebar-brand-text">Bonsai 0.9.0alpha0 documentation</span>
+  <span class="sidebar-brand-text">Bonsai 0.8.6 documentation</span>
   
   <select class="doc-version-switcher" onchange="switchDocs()">
     <option value="stable">Stable</option>
@@ -417,12 +417,12 @@
         </a>
         <div class="content-icon-container">
           <div class="view-this-page">
-  <a class="muted-link" href="https://github.com/IfcOpenShell/IfcOpenShell/blob/v0.9.0/src/bonsai/docs/guides/development/maintenance.rst?plain=true" title="View this page">
+  <a class="muted-link" href="https://github.com/IfcOpenShell/IfcOpenShell/blob/v0.8.0/src/bonsai/docs/guides/development/maintenance.rst?plain=true" title="View this page">
     <svg><use href="#svg-eye"></use></svg>
     <span class="visually-hidden">View this page</span>
   </a>
 </div><div class="edit-this-page">
-  <a class="muted-link" href="https://github.com/IfcOpenShell/IfcOpenShell/edit/v0.9.0/src/bonsai/docs/guides/development/maintenance.rst" rel="edit" title="Edit this page">
+  <a class="muted-link" href="https://github.com/IfcOpenShell/IfcOpenShell/edit/v0.8.0/src/bonsai/docs/guides/development/maintenance.rst" rel="edit" title="Edit this page">
     <svg><use href="#svg-pencil"></use></svg>
     <span class="visually-hidden">Edit this page</span>
   </a>
@@ -453,13 +453,13 @@
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/test-lint.yml</span></code></p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-lint.yaml</span></code></p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">MIN_IOS_PY_VERSION</span></code></p></td>
 </tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-ifcopenshell-python-pypi.yml</span></code></p></td>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-ifcopenshell-python-pypi.yml</span></code></p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">pyver</span></code> matrix</p></td>
 </tr>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-ifcopenshell-python.yml</span></code></p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-ifcopenshell-python.yml</span></code></p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">pyver</span></code> matrix</p></td>
 </tr>
 <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">nix/build-all.py</span></code></p></td>
@@ -498,7 +498,7 @@
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-bonsai-unstable.yml</span></code></p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-bonsai-daily.yml</span></code></p></td>
 <td><p>Blender download URL</p></td>
 </tr>
 </tbody>
@@ -516,13 +516,13 @@
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/test-lint.yml</span></code></p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-lint.yaml</span></code></p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">MIN_BLENDER_PY_VERSION</span></code></p></td>
 </tr>
-<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-bonsai.yml</span></code></p></td>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-bonsai.yml</span></code></p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">pyver</span></code> matrix</p></td>
 </tr>
-<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-bonsai-unstable.yml</span></code></p></td>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-bonsai-daily.yml</span></code></p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">pyver</span></code> matrix</p></td>
 </tr>
 <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">.github/scripts/publish-bonsai-releases.py</span></code></p></td>
@@ -543,10 +543,6 @@
 <p>Notes:</p>
 <ul class="simple">
 <li><p>Typically all packages are released at once using the same version schema</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">VERSION</span></code> uses Python/PEP 440-compatible spelling. For example, an alpha
-release may be <code class="docutils literal notranslate"><span class="pre">0.9.0alpha0</span></code> (canonicalized to <code class="docutils literal notranslate"><span class="pre">0.9.0a0</span></code>); build scripts
-derive numeric-only and SemVer forms such as <code class="docutils literal notranslate"><span class="pre">0.9.0</span></code> and
-<code class="docutils literal notranslate"><span class="pre">0.9.0-alpha0</span></code> where required.</p></li>
 <li><p>The <code class="docutils literal notranslate"><span class="pre">README.md</span></code> badges can serve as a visual reference for what versions have been released</p></li>
 <li><p>Corrective Release (if needed after a standard release):</p>
 <ul>
@@ -566,27 +562,26 @@ derive numeric-only and SemVer forms such as <code class="docutils literal notra
 </ul>
 <p>Things to update:</p>
 <ul class="simple">
-<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-bcf-pypi.yml</span></code> - release <a class="reference external" href="https://pypi.org/project/bcf-client/">bcf-client</a> to PyPI</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-bonsai.yml</span></code> - release bonsai in GitHub releases</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-bonsaiviewer.yml</span></code> - release Bonsai Viewer binaries in GitHub releases</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-bsdd-pypi.yml</span></code> - release <a class="reference external" href="https://pypi.org/project/bsdd/">bsdd</a> to PyPI</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-ifc4d-pypi.yml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifc4d/">ifc4d</a> to PyPI</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-ifc5d-pypi.yml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifc5d/">ifc5d</a> to PyPI</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-ifcclash-pypi.yml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifcclash/">ifcclash</a> to PyPI</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-ifcconvert.yml</span></code> - release ifcconvert binaries in GitHub releases</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-ifccsv-pypi.yml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifccsv/">ifccsv</a> to PyPI</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-ifcdiff-pypi.yml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifcdiff/">ifcdiff</a> to PyPI</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-ifcedit-pypi.yml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifcedit/">ifcedit</a> to PyPI</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-ifcfm-pypi.yml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifcfm/">ifcfm</a> to PyPI</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-ifccityjson-pypi.yml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifccityjson/">ifccityjson</a> to PyPI</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-ifcmcp-pypi.yml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifcopenshell-mcp/">ifcopenshell-mcp</a> to PyPI</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-ifcopenshell-python.yml</span></code> - release ifcopenshell-python binaries in GitHub releases</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-ifcopenshell-python-pypi.yml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifcopenshell/">ifcopenshell</a> wheels to PyPI</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-ifcpatch-pypi.yml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifcpatch/">ifcpatch</a> to PyPI</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-ifcquery-pypi.yml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifcquery/">ifcquery</a> to PyPI</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-ifcsverchok.yml</span></code> - release ifcsverchok Blender add-on in GitHub releases</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-ifctester-pypi.yml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifctester/">ifctester</a> to PyPI</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-ifcopenshell-wasm-wheel.yml</span></code> - release pyodide wasm wheel to <a class="reference external" href="https://github.com/IfcOpenShell/wasm-wheels">wasm-wheels</a></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-bcf-pypi.yml</span></code> - release <a class="reference external" href="https://pypi.org/project/bcf-client/">bcf-client</a> to PyPI</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-bonsai.yml</span></code> - release bonsai in GitHub releases</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-bsdd-pypi.yaml</span></code> - release <a class="reference external" href="https://pypi.org/project/bsdd/">bsdd</a> to PyPI</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-ifc4d-pypi.yaml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifc4d/">ifc4d</a> to PyPI</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-ifc5d-pypi.yaml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifc5d/">ifc5d</a> to PyPI</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-ifcclash-pypi.yaml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifcclash/">ifcclash</a> to PyPI</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-ifcconvert.yml</span></code> - release ifcconvert binaries in GitHub releases</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-ifccsv-pypi.yaml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifccsv/">ifccsv</a> to PyPI</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-ifcdiff-pypi.yaml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifcdiff/">ifcdiff</a> to PyPI</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-ifcedit-pypi.yaml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifcedit/">ifcedit</a> to PyPI</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-ifcfm-pypi.yaml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifcfm/">ifcfm</a> to PyPI</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-ifccityjson-pypi.yaml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifccityjson/">ifccityjson</a> to PyPI</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-ifcmcp-pypi.yaml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifcopenshell-mcp/">ifcopenshell-mcp</a> to PyPI</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-ifcopenshell-python.yml</span></code> - release ifcopenshell-python binaries in GitHub releases</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-ifcopenshell-python-pypi.yml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifcopenshell/">ifcopenshell</a> wheels to PyPI</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-ifcpatch-pypi.yaml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifcpatch/">ifcpatch</a> to PyPI</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-ifcquery-pypi.yaml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifcquery/">ifcquery</a> to PyPI</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-ifcsverchok.yml</span></code> - release ifcsverchok Blender add-on in GitHub releases</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-ifctester-pypi.yml</span></code> - release <a class="reference external" href="https://pypi.org/project/ifctester/">ifctester</a> to PyPI</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/ci-pyodide-wasm-release.yml</span></code> - release pyodide wasm wheel to <a class="reference external" href="https://github.com/IfcOpenShell/wasm-wheels">wasm-wheels</a></p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">.github/workflows/publish-bonsai-releases.yml</span></code> - publish Bonsai Blender extension to <a class="reference external" href="https://extensions.blender.org/add-ons/bonsai/">Blender extensions platform</a></p>
 <ul>
 <li><p>❗ Requires <code class="docutils literal notranslate"><span class="pre">BLENDER_EXTENSIONS_TOKEN</span></code> secret to be set - ❗ not yet configured</p></li>
@@ -645,7 +640,7 @@ derive numeric-only and SemVer forms such as <code class="docutils literal notra
               <a class="muted-link " href="https://ifcopenshell.org" aria-label="IfcOpenShell">
                 <img src="https://ifcopenshell.org/assets/images/logo.png" style="width: auto;" />
             </a>
-              <a class="muted-link " href="https://github.com/IfcOpenShell/IfcOpenShell/tree/v0.9.0/src/bonsai/docs" aria-label="GitHub">
+              <a class="muted-link " href="https://github.com/IfcOpenShell/IfcOpenShell/tree/v0.8.0/src/bonsai/docs" aria-label="GitHub">
                 <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16">
                     <path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"></path>
                 </svg>
@@ -685,7 +680,7 @@ derive numeric-only and SemVer forms such as <code class="docutils literal notra
       
     </aside>
   </div>
-</div><script src="../../_static/documentation_options.js?v=c72a7fdd"></script>
+</div><script src="../../_static/documentation_options.js?v=279f42e0"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../_static/scripts/furo.js?v=46bd48cc"></script>
